@@ -6,7 +6,7 @@ description:
 comments_disabled: false
 home_pin: true
 slug: calm_winds
-tags: [poetry]
+tags: [creative]
 aliases: ["/miscellaneous/calm_winds/"]
 ---
 

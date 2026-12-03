@@ -6,7 +6,7 @@ description:
 comments_disabled: false
 home_pin: false
 slug: the_crowd
-tags: [poetry]
+tags: [creative]
 aliases: ["/miscellaneous/the_crowd/"]
 ---
 if you had the world's attention, what would you say? <br>

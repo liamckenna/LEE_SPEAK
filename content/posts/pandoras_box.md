@@ -7,7 +7,7 @@ comments_disabled: false
 home_pin: false
 draft: false
 slug: pandoras_box
-tags: [personal]
+tags: [personal, creative]
 aliases: ["/miscellaneous/pandoras_box/"]
 ---
 

@@ -6,7 +6,7 @@ description: The bus slows down but never stops entirely.
 comments_disabled: false
 home_pin: false
 slug: kyoto_night_1
-tags: [personal, poetry]
+tags: [personal, creative]
 aliases: ["/miscellaneous/kyoto_night_1/"]
 ---
 
